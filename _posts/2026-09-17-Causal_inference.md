@@ -16,8 +16,10 @@ It was truly an enlightening experience learning about the "causal revolution" a
 
 * The third rung is highest rung, the rung of imagination or the rung of counterfactuals. In this rung, we want to ask questions like "suppose Bob has been smoking and has lung cancer, what is the the probability that Bob has lung cancer given that Bob didn't smoke for the past thirty years?". So, you are imagining a world that is different from what is factually true. i.e, we want to compute $$P(Y_{\neg X}\mid X,Y)$$, where $$Y_{\neg X}$$ denotes the event "has cancer and didn't smoke". The standard theory of probability is not equipped to handle such situations, and asking to compute $$P(Y_{\neg X}\mid X,Y)$$ might even seem ridiculuous to someone who is formally trained in porbability theory. However, we humans compute and imagine such situations in our mind all the time. Again, the probabilites $$P(X\mid Y), P(X\mid \textrm{do}(Y)), \cdots$$ is not sufficient to answer such questions. We won't get into the intricacies of solving such counterfactual questions here though; an interested reader can read about it in chapter 8 of Pearl's book.
 
+# Causal AI
+Now that I have covered the basics of causal inference I would like to get into some of my own questions about causal inference. 
+
 [^gene]: Fisher was right to some extent. There is indeed a gene that increases smkking tendency: https://www.newswise.com/articles/genetic-connection-to-cigarette-smoking
 [^causalungcancer]: See Chapter 5 of Pearl's book to learn about the resolution of this issue using causal diagrams. 
 <img src="{{ '/assets/css/images/rungsofcausality.webp' | relative_url }}" style="display: block; width: 300px; max-width: 100%; height: auto; margin: 1rem auto 0;">
 
-*This is blog under progress....*
