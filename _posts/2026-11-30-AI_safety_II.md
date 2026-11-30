@@ -12,4 +12,3 @@ In the first part, I wrote about AI alignment, bioweapons and GPU chips. Since t
 
 <img src="{{ '/assets/css/images/thealignmentproblem.jpeg' | relative_url }}" style="display: block; width: 250px; max-width: 100%; height: auto; margin: 1rem auto 0;">
 
-*This blog is under progress*
