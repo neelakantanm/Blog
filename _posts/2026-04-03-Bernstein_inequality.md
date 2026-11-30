@@ -4,14 +4,14 @@ title: "Bernstein's Inequalities"
 date: 2026-04-03
 comments: true
 ---
-Bernstein inequalities are one of the most fundamental inequalities in Fourier analysis. The goal of this post is to give a simple proof sketch of the two Bernstein inequalities as I believe that every analyst should see the proof at least once in their life (moreover, I couldn't find the full statement of the two inequalities online even though they are widely used).  There is also the classic Bernstein's inequality in probability theory [Bernstein's inequality](https://en.wikipedia.org/wiki/Bernstein_inequalities_(probability_theory)), which isn't related to the one I am discussing here.
+Bernstein's inequalities are among the most fundamental inequalities in Fourier analysis. The goal of this post is to give a simple proof sketch of the two Bernstein inequalities as I believe that every analyst should see the proof at least once in their life (moreover, I couldn't find the full statement of the two inequalities online even though they are widely used).  There is also the classic [Bernstein inequality](https://en.wikipedia.org/wiki/Bernstein_inequalities_(probability_theory)) in probability theory, which isn't related to the one I am discussing here.
 
 One of the basic ideas in Fourier analysis is about decomposing the frequency space into amenable pieces corresponding to the problem one is working on. 
 For example, [Littlewood-Paley theory](https://en.wikipedia.org/wiki/Littlewood–Paley_theory) 
-is based on dyadic decomposition of the frequency space, which is what we will focus on in this post. Heuristically, the first Bernstein inequality explains what happens to the $$L^p$$ norm of a function when the function is truncated to its large frequencies $$2^N$$. The second Bernstein inequality says that $$W^{s,p}$$-Sobolev norm of a function truncated to a frequency $$2^N$$ asymptotically grows like $$N^s$$ times the $$L^p$$ norm of the truncated function. 
+is based on dyadic decomposition of the frequency space, which is what we will focus on in this post. Heuristically, the first Bernstein inequality explains what happens to the $$L^p$$ norm of a function when the function is truncated to frequencies of size $$N$$. The second Bernstein inequality says that the $$W^{s,p}$$-Sobolev norm of a function truncated to frequencies of size $$N$$ grows like $$N^s$$ times the $$L^p$$ norm of the truncated function. 
 
 
-**Theorem.** Fix $$N \in 2^{\mathbb{Z}}$$, and let $$P_N$$ be the Littlewood-Paley projection to frequency $$2^N$$. 
+**Theorem.** Fix $$N \in 2^{\mathbb{Z}}$$, let $$P_N$$ be the Littlewood-Paley projection to frequencies $$|\xi| \sim N$$, and write $$f_N = P_N f$$. 
 
 
 1. **Bernstein's inequality I**
@@ -29,7 +29,7 @@ is based on dyadic decomposition of the frequency space, which is what we will f
 
    $$
    \begin{align}
-   \|\nabla^s f_N\|_{L^p}
+   \||\nabla|^s f_N\|_{L^p}
    \sim
    N^s \|f_N\|_{L^p},
    \qquad 1 \le p \le \infty,\ s \in \mathbb{R}.
@@ -154,7 +154,7 @@ N^s \|f\|_{L^p}\, \|\check{\rho}\|_{L^1}.
 \end{aligned}
 $$
 
-Applying the same flattening trick as above yields
+Applying the same second-cutoff trick as above yields
 
 $$
 \begin{align}
