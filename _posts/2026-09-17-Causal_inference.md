@@ -16,10 +16,41 @@ It was truly an enlightening experience learning about the "causal revolution" a
 
 * The third rung is the highest rung, the rung of imagination or the rung of counterfactuals. In this rung, we want to ask questions like "suppose Bob has been smoking and has lung cancer, what is the probability that Bob would have lung cancer had he not smoked for the past thirty years?". So, you are imagining a world that is different from what is factually true, i.e., we want to compute $$P(Y_{\neg X}\mid X,Y)$$, where $$Y_{\neg X}$$ denotes the event "would have lung cancer had he not smoked". The standard theory of probability is not equipped to handle such situations, and asking to compute $$P(Y_{\neg X}\mid X,Y)$$ might even seem ridiculous to someone who is formally trained in probability theory. However, we humans compute and imagine such situations in our mind all the time. Again, the probabilities $$P(X\mid Y), P(X\mid \textrm{do}(Y)), \cdots$$ are not sufficient to answer such questions. We won't get into the intricacies of solving such counterfactual questions here though; an interested reader can read about it in chapter 8 of Pearl's book.
 
+<img src="{{ '/assets/css/images/rungsofcausality.webp' | relative_url }}" style="display: block; width: 300px; max-width: 100%; height: auto; margin: 1rem auto 0;">
 ## Causal AI
+<<<<<<< HEAD
+Now, I am going to expound on some of my confusions regarding the question of whether the current frontier AI models have causal inference capacity like us humans or not, i.e., to which rung of causal inference do these models belong to? From the interviews and lectures I have seen online, Judea Pearl [^JPinterview] and Elias Bareinboim [^EBlecture] (a student of Judea Pearl) believes that current AI models don't have any causal inference capacity from rung 2 and 3. I definitely I agree with the idea that any amount of data cannot answer causal questions about the data itself. Here is a simple example to see this. Suppose $$X$$ and $$Y$$ are two random variables that are each $$0$$ or $$1$$ with equal probability, and they agree $$90%$$ of the time. There are two very different ways nature could have produced this data. In world A, $$X$$ causes $$Y$$: we toss a fair coin to get $$X$$, and $$Y$$ copies $$X$$ but gets flipped with probability $$0.1$$. In world B, it is the other way around: $$Y$$ is the coin toss and $$X$$ is the noisy copy. Both worlds give exactly the same joint distribution $$P(X,Y)$$, so no amount of data can tell them apart. But they give different answers to the rung 2 question. In world A, forcing $$X=1$$ drags $$Y$$ along with it, so $$P(Y=1\mid \textrm{do}(X=1)) = 0.9$$. In world B, $$Y$$ doesn't care what we do to $$X$$, so $$P(Y=1\mid \textrm{do}(X=1)) = 0.5$$. Here is a short simulation:
+import numpy as np
+rng = np.random.default_rng(0)
+N = 1_000_000
+
+def noisy_copy(v):
+    # copy v, but flip each bit with probability 0.1
+    return v ^ (rng.random(N) < 0.1)
+
+# World A: X causes Y
+xA = rng.integers(0, 2, N)
+yA = noisy_copy(xA)
+
+# World B: Y causes X
+yB = rng.integers(0, 2, N)
+xB = noisy_copy(yB)
+
+# The data looks the same in both worlds
+print(yA[xA == 1].mean(), yB[xB == 1].mean())   # 0.90, 0.90
+
+# Now force X = 1 in both worlds
+yA_do = noisy_copy(np.ones(N, dtype=int))  # Y still copies X
+yB_do = rng.integers(0, 2, N)              # Y ignores X
+print(yA_do.mean(), yB_do.mean())          # 0.90, 0.50
+
+
+Observe that $$P(Y=1\mid X=1) = 0.9$$ in both worlds, but it equals $$P(Y=1\mid \textrm{do}(X=1))$$ only in world A. To answer the rung 2 question, you need to know which way the arrow points, and that information is simply not in the data.
+=======
 Now that I have covered the basics of causal inference, I would like to get into some of my own questions about causal inference. 
+>>>>>>> 53ce72d5e0851e25e296ed378121febdcf78624f
 
 [^gene]: Fisher was right to some extent. There is indeed a gene that increases smoking tendency: https://www.newswise.com/articles/genetic-connection-to-cigarette-smoking
 [^causalungcancer]: See Chapter 5 of Pearl's book to learn about the resolution of this issue using causal diagrams. 
-<img src="{{ '/assets/css/images/rungsofcausality.webp' | relative_url }}" style="display: block; width: 300px; max-width: 100%; height: auto; margin: 1rem auto 0;">
-
+[^JPinterview]: [Judea Pearl interview](https://www.youtube.com/watch?v=FleTXB1fAcQ&t=4397s): In this interview Judea Pearl claims that modern LLMs are merely summarizing the information from the internet. 
+[^EBlecture]: [Towards Causla AI: From Mechanism to understanding](phttps://www.youtube.com/results?search_query=IPAM+UCLA). In this lecure Elias gives a few examples where he prompted a chatbot with some questions to which its reponse didn't show enough causal understanding. However, I wasn't able to replicate any of the examples successfully, at least in the ChatGPT Astra and Claude Fable. I am quite skeptical of these examples.  
