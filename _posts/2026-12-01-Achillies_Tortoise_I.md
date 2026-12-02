@@ -10,11 +10,11 @@ Achilles (a Greek warrior, the fleetest of the foot of all mortals) and a Tortoi
 
 *Tortoise*: I have read in the book *Godel, Echer and Bach* it is the Zeno's flag. 
 
-*Achilles*: I have also read the book. 
+*Achilles*: Is that so? I was also wondering why the hole in the flag isn't stopping the wind from whipping the flag. 
 
-*Tortoise*: 
+*Tortoise*: Are you sure that it is the wind that is causing the flag to flutter?
 
-*Achilles*: 
+*Achilles*: What else could it be? It is conventional wisdom that the wind causes the flag to flutter. Can't you see the flag fluttering getting more vigorous as the strength of the wind is increasing? You've been asking too many illogical questions lately. 
 
 *Tortoise*: 
 
