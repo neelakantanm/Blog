@@ -12,6 +12,19 @@ layout: default
     {{ content }}
   </div>
 
+  <script>
+    // Colour each speaker in a .dialogue block by order of first appearance.
+    document.querySelectorAll('.post-content .dialogue').forEach(function (block) {
+      var voices = {};
+      block.querySelectorAll('p > strong:first-child').forEach(function (name) {
+        if (name.parentElement.firstChild !== name) return;
+        var who = name.textContent.replace(/:\s*$/, '').trim();
+        if (!(who in voices)) voices[who] = Object.keys(voices).length + 1;
+        name.setAttribute('data-voice', voices[who]);
+      });
+    });
+  </script>
+
   {% if page.comments != false %}
     {% include comments.html %}
   {% endif %}

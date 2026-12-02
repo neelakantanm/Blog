@@ -137,6 +137,30 @@ a:hover {
   height: auto;
 }
 
+/* Dialogues, play-script style. In a post, wrap the conversation in
+   <div class="dialogue" markdown="1"> ... </div> (blank line after the
+   opening tag and before the closing one) and start each line with
+   **Name:**. The script in _layouts/post.html gives each speaker a colour,
+   in order of first appearance. */
+.dialogue {
+  margin: 1.75rem 0;
+}
+
+.dialogue p {
+  margin: 0 0 0.9rem;
+}
+
+.dialogue p > strong:first-child {
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  margin-right: 0.15em;
+}
+
+.dialogue strong[data-voice="1"] { color: #a3401d; }
+.dialogue strong[data-voice="2"] { color: #1f7a52; }
+.dialogue strong[data-voice="3"] { color: #1d5fa3; }
+.dialogue strong[data-voice="4"] { color: #7a3f9d; }
+
 @media (max-width: 900px) {
   .site-shell {
     grid-template-columns: 1fr;

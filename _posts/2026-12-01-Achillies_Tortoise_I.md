@@ -4,30 +4,32 @@ title: "Achilles and Tortoise - Causation"
 date: 2026-12-01
 comments: true
 ---
-Achilles (a Greek warrior, the fleetest of the foot of all mortals) and a Tortoise are standing together on a dusty runway in the hot sun. Far down the runway, on a tall flagpole, there hands a large rectangular. The flag is solid red, excpet where a thin ring-shaped hole has been cut out of it, through which one can see the sky. It is a particularly windy day, and the flag is fluttering wildly.
+Achilles (a Greek warrior, the fleetest of foot of all mortals) and a Tortoise are standing together on a dusty runway in the hot sun. Far down the runway, on a tall flagpole, there hangs a large rectangular flag. The flag is solid red, except where a thin ring-shaped hole has been cut out of it, through which one can see the sky. It is a particularly windy day, and the flag is fluttering wildly.
 
-*Achilles*: What is that strange flag down at the other end of the track?
+<div class="dialogue" markdown="1">
 
-*Tortoise*: I have read in the book *Godel, Echer and Bach* it is the Zeno's flag. 
+**Achilles:** What is that strange flag down at the other end of the track?
 
-*Achilles*: Is that so? I was also wondering why the hole in the flag isn't stopping the wind from whipping the flag. 
+**Tortoise:** I have read in the book *Gödel, Escher, Bach* that it is Zeno's flag.
 
-*Tortoise*: Are you sure that it is the wind that is causing the flag to flutter?
+**Achilles:** Is that so? I was also wondering why the hole in the flag isn't stopping the wind from whipping the flag.
 
-*Achilles*: What else could it be? It is conventional wisdom that the wind causes the flag to flutter. Can't you see the flag fluttering getting more vigorous as the strength of the wind is increasing? You've been asking too many illogical questions lately. 
+**Tortoise:** Are you sure that it is the wind that is causing the flag to flutter?
 
-*Tortoise*: 
+**Achilles:** What else could it be? It is conventional wisdom that the wind causes the flag to flutter. Can't you see the flag fluttering getting more vigorous as the strength of the wind is increasing? You've been asking too many illogical questions lately.
 
-*Achilles*: 
+**Tortoise:**
 
-*Tortoise*: 
+**Achilles:**
 
-*Achilles*: 
+**Tortoise:**
 
-*Tortoise*: 
+**Achilles:**
 
-*Achilles*: 
+**Tortoise:**
 
-*Tortoise*: 
+**Achilles:**
 
+**Tortoise:**
 
+</div>
